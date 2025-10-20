@@ -102,3 +102,4 @@ D:\MidFlowers\RemoteChecker\StandaloneRemoteChecker\obj\Debug\net8.0-windows\ref
 D:\MidFlowers\RemoteChecker\StandaloneRemoteChecker\obj\Debug\net8.0-windows\StandaloneRemoteChecker.pdb
 D:\MidFlowers\RemoteChecker\StandaloneRemoteChecker\obj\Debug\net8.0-windows\StandaloneRemoteChecker.genruntimeconfig.cache
 D:\MidFlowers\RemoteChecker\StandaloneRemoteChecker\obj\Debug\net8.0-windows\ref\StandaloneRemoteChecker.dll
+D:\MidFlowers\RemoteChecker\StandaloneRemoteChecker\obj\Debug\net8.0-windows\StandaloneRemoteChecker.sourcelink.json

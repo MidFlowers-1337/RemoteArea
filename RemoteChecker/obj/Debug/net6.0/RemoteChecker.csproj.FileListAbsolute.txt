@@ -64,3 +64,4 @@ D:\MidFlowers\RemoteChecker\obj\Debug\net6.0\refint\RemoteChecker.dll
 D:\MidFlowers\RemoteChecker\obj\Debug\net6.0\RemoteChecker.pdb
 D:\MidFlowers\RemoteChecker\obj\Debug\net6.0\RemoteChecker.genruntimeconfig.cache
 D:\MidFlowers\RemoteChecker\obj\Debug\net6.0\ref\RemoteChecker.dll
+D:\MidFlowers\RemoteChecker\obj\Debug\net6.0\RemoteChecker.sourcelink.json
