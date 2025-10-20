@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RemoteChecker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59eb90c602379045e69facd807fec34143679660")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8562a7858e08ce02de0f92fa2651cdc160d509c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("RemoteChecker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RemoteChecker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
