@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StandaloneRemoteChecker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+faa4b1c452d614ce940a0541590e6bc386a91c19")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("StandaloneRemoteChecker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StandaloneRemoteChecker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
